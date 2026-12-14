@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kailash Subramaniyan — Resume (1-Page)</title>
+  <link rel="icon" href="assets/avatar.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #09090b;
+      --muted: #52525b;
+      --accent: #09090b;
+      --line: #d4d4d8;
+      --bg: #f4f4f5;
+      --paper: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.4;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .toolbar {
+      max-width: 210mm;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 8px 15px;
+      border-radius: 8px;
+      border: 1px solid #d4d4d8;
+      background: #ffffff;
+      color: #09090b;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .toolbar .print-btn {
+      background: #09090b;
+      border-color: #09090b;
+      color: #ffffff;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      background: var(--paper);
+      padding: 13mm 15mm;
+      border: 1px solid #e4e4e7;
+      box-shadow: 0 10px 30px rgba(9, 9, 11, 0.08);
+    }
+
+    header {
+      text-align: center;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 3px;
+      font-size: 1.48rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .headline {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .contact-line {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .contact-line a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    section {
+      margin-bottom: 9px;
+    }
+
+    h2 {
+      margin: 0 0 5px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 2px;
+    }
+
+    p {
+      margin: 0 0 5px;
+      font-size: 0.79rem;
+    }
+
+    .skills-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: 0.78rem;
+    }
+
+    .skills-list li + li {
+      margin-top: 2px;
+    }
+
+    .job {
+      margin-bottom: 8px;
+    }
+
+    .job-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 2px;
+    }
+
+    .job-title {
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .job-meta {
+      font-size: 0.76rem;
+      font-style: italic;
+      color: var(--muted);
+      padding-right: 3px;
+    }
+
+    ul.bullets {
+      margin: 2px 0 3px;
+      padding-left: 16px;
+      font-size: 0.775rem;
+    }
+
+    ul.bullets li + li {
+      margin-top: 2px;
+    }
+
+    .tech-line {
+      font-size: 0.74rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .sub-heading {
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin: 4px 0 1px;
+      color: var(--ink);
+    }
+
+    @media screen and (max-width: 760px) {
+      body {
+        padding: 14px 10px 32px;
+      }
+
+      .toolbar a,
+      .toolbar button {
+        flex: 1 1 160px;
+        text-align: center;
+      }
+
+      .page {
+        min-height: auto;
+        padding: 20px 16px;
+        border-radius: 10px;
+      }
+
+      h1 {
+        font-size: 1.24rem;
+      }
+
+      p,
+      .skills-list,
+      ul.bullets {
+        font-size: 0.84rem;
+        line-height: 1.48;
+      }
+
+      .job-head {
+        flex-direction: column;
+        gap: 2px;
+      }
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 8mm 10mm;
+      }
+
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .page {
+        border: none;
+        box-shadow: none;
+        max-width: none;
+        min-height: auto;
+        padding: 0 2mm;
+        overflow-wrap: break-word;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html">← Back to Profile</a>
+    <a class="print-btn" href="assets/Kailash_Subramaniyan_Resume.pdf" download="Kailash_Subramaniyan_Resume.pdf">Download 1-Page PDF</a>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1>Kailash Subramaniyan</h1>
+      <div class="headline">UAV &amp; Embedded Systems Software Developer | GCS (QGC / Qt / C++) | MAVLink | Embedded Linux</div>
+      <div class="contact-line">
+        +91 63829 93594 &nbsp;|&nbsp;
+        <a href="mailto:kailash.devcodes@gmail.com">kailash.devcodes@gmail.com</a> &nbsp;|&nbsp;
+        <a href="https://www.linkedin.com/in/kailashsubramaniyan-b55514385">linkedin.com/in/kailashsubramaniyan-b55514385</a><br />
+        Preferred Locations: Coimbatore | Chennai | Bengaluru | Remote &nbsp;—&nbsp; Native: Pudukkottai, Tamil Nadu
+      </div>
+    </header>
+
+    <section>
+      <h2>Profile Summary</h2>
+      <p>
+        UAV &amp; Embedded Systems Software Developer with 3+ years of experience across Ground Control Station (GCS) engineering, companion computer autonomy, and real-time Embedded Linux / Radar DSP platforms. Currently developing an In-House Enterprise UAV GCS on QGroundControl with internet-based MAVLink telemetry and autonomous landing workflows. Strong foundation in C, C++, Qt/QML, Python, Xilinx/AMD Zynq (PetaLinux), FPGA register interfacing, CFAR target-detection logic, TCP/UDP networking, and end-to-end customer delivery.
+      </p>
+    </section>
+
+    <section>
+      <h2>Key Skills</h2>
+      <ul class="skills-list">
+        <li><strong>UAV &amp; GCS:</strong> QGroundControl (QGC), MAVLink Protocol, In-House GCS Development, PX4/ArduPilot Integration, Companion Computers, QR Precision Landing, LiDAR Soft Landing, Internet Telemetry</li>
+        <li><strong>Programming &amp; GUIs:</strong> C, C++, Python, Qt, QML, NiceGUI, Multi-threading, TCP/UDP Networking &amp; Custom Packet Framing</li>
+        <li><strong>Embedded &amp; DSP:</strong> Embedded Linux, Xilinx/AMD Zynq, PetaLinux (XSA), Low-Latency FPGA Register Interfacing, Raspberry Pi, CFAR Target Detection, DRFM/DRPU</li>
+        <li><strong>Cloud, DevOps &amp; Tools:</strong> Cloud Integration, CI/CD, Git, GitHub, Linux Boot/Bash Scripting, SSH Deployment, Customer-End Testing</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Work Experience</h2>
+
+      <div class="job">
+        <div class="job-head">
+          <div class="job-title">Drone Software Developer — SkyX Aerospace Private Limited</div>
+          <div class="job-meta">April 2026 – Present | Coimbatore</div>
+        </div>
+        <ul class="bullets">
+          <li><strong>In-House Enterprise UAV GCS:</strong> Developing an enterprise Ground Control Station built on QGroundControl (Qt, QML, C++) with MAVLink protocol integration and cloud-based analytics for centralized UAV fleet operations.</li>
+          <li><strong>QR Precision Landing &amp; LiDAR Soft Landing:</strong> Integrated companion-computer vision (QR marker target alignment) and LiDAR rangefinder feedback over MAVLink for autonomous precision approach and controlled soft touchdown.</li>
+          <li><strong>Internet-Based MAVLink Telemetry:</strong> Engineered remote MAVLink telemetry communication over IP/internet links between UAVs, GCS, and cloud backends for beyond-line-of-sight monitoring.</li>
+          <li><strong>AI-Assisted SDLC:</strong> Executed the complete software development lifecycle (planning, implementation, testing, and iteration) using AI-assisted engineering workflows.</li>
+        </ul>
+        <div class="tech-line">Technologies: QGroundControl, MAVLink, C++, Qt, QML, Python, Companion Computers, Cloud Integration, Linux</div>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div class="job-title">Technical Co-Mentor – DevOps — Error Makes Clever</div>
+          <div class="job-meta">December 2025 – April 2026 | Remote</div>
+        </div>
+        <ul class="bullets">
+          <li>Coordinated mentor-student sessions, scheduled meetings, and managed mentor-mentee pairings for the DevOps mentorship track; supported operations covering CI/CD, cloud infrastructure, and GitHub workflows.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div class="job-title">Research Development Software Engineer — Aerowave Systems</div>
+          <div class="job-meta">June 2023 – July 2025 | Bengaluru</div>
+        </div>
+        <ul class="bullets">
+          <li><strong>DRFM (Digital RF Memory):</strong> Developed low-latency embedded C/C++ logic reading FPGA registers and executing hardware-coordinated processing specified with FPGA engineers on Xilinx/AMD Zynq platforms.</li>
+          <li><strong>DRPU (Digital Receiver Processing Unit):</strong> Built a Qt control application and low-latency FPGA register processing pipeline implementing domain-specific <strong>CFAR (Constant False Alarm Rate)</strong> target-detection logic.</li>
+          <li><strong>Embedded Linux &amp; Networking:</strong> Built custom PetaLinux OS images from XSA hardware definition files for Xilinx/AMD Zynq; engineered TCP/UDP network stacks for subsystem-to-controller communication.</li>
+          <li><strong>ECHS &amp; DF Control GUIs:</strong> Developed multi-threaded Qt HMIs for embedded hardware testing/diagnostics (ECHS) and automated RF direction-finding control (DF).</li>
+          <li><strong>RFOF Monitoring Service:</strong> Built a Python (NiceGUI) Linux monitoring service on Raspberry Pi with real-time dashboards, logging, custom multi-threaded TCP/UDP framing, and Linux boot auto-start scripts.</li>
+          <li><strong>Delivery &amp; Mentoring:</strong> Handled customer meetings, customer-end validation testing, and trained teammates and interns on engineering workflows.</li>
+        </ul>
+        <div class="tech-line">Technologies: C, C++, Qt, Python (NiceGUI), Xilinx Zynq, PetaLinux, FPGA Registers, CFAR, TCP/UDP, Raspberry Pi</div>
+      </div>
+    </section>
+
+    <section style="margin-bottom: 0;">
+      <h2>Education</h2>
+      <div class="job-head">
+        <div class="job-title">Bachelor of Computer Applications (BCA) — Computer Programming</div>
+        <div class="job-meta">June 2020 – April 2023</div>
+      </div>
+      <p style="margin-bottom: 0;">Bharathidasan University (National College, Trichy)</p>
+    </section>
+  </main>
+</body>
+</html>

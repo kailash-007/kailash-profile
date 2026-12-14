@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kailash Subramaniyan — Software Developer</title>
+  <link rel="icon" href="assets/avatar.svg" type="image/svg+xml" />
+  <meta name="description" content="Personal profile of Kailash Subramaniyan — Software Developer working on drone ground control stations, companion systems, and embedded Linux." />
+  <meta property="og:title" content="Kailash Subramaniyan — Software Developer" />
+  <meta property="og:description" content="Drone software, Ground Control Stations (QGroundControl / Qt), Embedded Linux (Xilinx Zynq / Raspberry Pi), and C++ / Python development." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+  <div id="appShell">
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="#top" class="brand">
+          <span class="brand-mark">KS</span>
+          <span class="brand-name">Kailash Subramaniyan</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+          <a href="#work">Work</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="resume.html">Resume</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch white or black theme" title="Switch white / black theme">
+            <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+          </button>
+          <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open menu" aria-expanded="false">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-layout">
+            <div>
+              <span class="hero-kicker" id="heroStatusBadge">Software Developer • Drones &amp; Embedded Linux</span>
+
+              <h1 id="heroTitle">
+                I build reliable software that connects real hardware to the people using it.
+              </h1>
+
+              <p class="hero-sub" id="heroSub">
+                Hi, I'm Kailash. Over the last three years, I've worked on <strong>drone ground control stations (QGroundControl / Qt)</strong>, <strong>companion landing workflows</strong>, and <strong>embedded Linux &amp; radar software</strong> on Xilinx Zynq and Raspberry Pi.
+              </p>
+
+              <div class="hero-cta">
+                <a id="bookMeetingBtn" href="#contact" class="btn btn-primary" style="display:none;">Schedule a Call</a>
+                <a id="heroResumePrimary" href="resume.html" class="btn btn-primary app-hidden">View 1-Page Resume</a>
+                <button id="copyEmailBtn" type="button" class="btn btn-primary">
+                  Copy Email
+                </button>
+                <a href="https://www.linkedin.com/in/kailashsubramaniyan-b55514385" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  LinkedIn
+                </a>
+                <a id="githubHeroBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="display:none;">
+                  GitHub
+                </a>
+                <a id="heroResumeSecondary" href="resume.html" class="btn btn-secondary">
+                  1-Page Resume
+                </a>
+              </div>
+            </div>
+
+            <!-- Profile Summary Card -->
+            <aside class="profile-card" aria-label="Quick summary">
+              <div class="profile-mini">
+                <!-- Replace assets/avatar.svg with assets/photo.jpg when ready -->
+                <img src="assets/avatar.svg" alt="Kailash Subramaniyan" class="avatar-img" />
+                <div>
+                  <h2>Kailash Subramaniyan</h2>
+                  <p>Drone Software Developer at SkyX Aerospace</p>
+                </div>
+              </div>
+              <div class="kv-list">
+                <div class="kv-row">
+                  <span class="kv-k">Experience</span>
+                  <span class="kv-v">3+ Years</span>
+                </div>
+                <div class="kv-row">
+                  <span class="kv-k">Main Focus</span>
+                  <span class="kv-v">Drone GCS &amp; Embedded Linux</span>
+                </div>
+                <div class="kv-row">
+                  <span class="kv-k">Languages</span>
+                  <span class="kv-v">C, C++, Python, Qt / QML</span>
+                </div>
+                <div class="kv-row">
+                  <span class="kv-k">Platforms</span>
+                  <span class="kv-v">QGC, MAVLink, Zynq, Raspberry Pi</span>
+                </div>
+                <div class="kv-row">
+                  <span class="kv-k">Education</span>
+                  <span class="kv-v">BCA (2020 – 2023)</span>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAILORED SECTION WRAPPER (Switcher + Dynamic Content Together) -->
+      <section id="perspective" class="section" aria-label="Tailored view">
+        <div class="container">
+          <div class="perspective-toolbar">
+            <div class="audience-bar" role="tablist" aria-label="Switch viewer mode">
+              <button class="audience-btn active" type="button" data-audience="company">Companies &amp; Teams</button>
+              <button class="audience-btn" type="button" data-audience="mentor">Career Mentoring</button>
+              <button class="audience-btn" type="button" data-audience="hiring">Hiring Team</button>
+            </div>
+            <button class="btn btn-secondary btn-sm" id="copyViewLinkBtn" type="button">Copy Share Link</button>
+          </div>
+
+          <!-- TAILORED A: Hiring Team / HR View -->
+          <div id="personaHiring" class="app-hidden">
+          <div class="section-header">
+            <div>
+              <span class="eyebrow">For Hiring Teams &amp; HR</span>
+              <h2 class="section-title">Quick Candidate Summary</h2>
+              <p class="section-sub">Everything needed for an initial screening — my background, target roles, locations, and direct resume link.</p>
+            </div>
+            <a href="resume.html" class="btn btn-primary btn-sm">Open 1-Page Resume</a>
+          </div>
+
+          <div class="hr-metrics-grid">
+            <div class="hr-metric-card">
+              <span class="hr-metric-label">Experience</span>
+              <span class="hr-metric-val">3+ Years</span>
+              <span class="hr-metric-sub">Embedded systems &amp; drone software</span>
+            </div>
+            <div class="hr-metric-card">
+              <span class="hr-metric-label">Target Roles</span>
+              <span class="hr-metric-val">Drone / Embedded Dev</span>
+              <span class="hr-metric-sub">UAV Software • Embedded Linux • Qt C++</span>
+            </div>
+            <div class="hr-metric-card">
+              <span class="hr-metric-label">Preferred Locations</span>
+              <span class="hr-metric-val">South India / Remote</span>
+              <span class="hr-metric-sub">Bengaluru, Chennai, Coimbatore, or Remote</span>
+            </div>
+            <div class="hr-metric-card">
+              <span class="hr-metric-label">Education</span>
+              <span class="hr-metric-val">BCA (2020–2023)</span>
+              <span class="hr-metric-sub">Bharathidasan University, Trichy</span>
+            </div>
+          </div>
+
+          <div class="focus-grid">
+            <article class="focus-card">
+              <h3>Why Teams Hire Me</h3>
+              <p>I bridge the gap between low-level hardware and user-facing software.</p>
+              <ul class="bullet-list">
+                <li><strong>End-to-End Ownership:</strong> Comfortable taking a feature from Linux board bring-up and networking all the way to the Qt/QML operator screen.</li>
+                <li><strong>Fast Onboarding:</strong> Picked up Xilinx Zynq, PetaLinux, Radar DSP/CFAR, and QGroundControl/MAVLink on the job and shipped to customers.</li>
+                <li><strong>Reliable Delivery:</strong> Experienced in customer-site testing, writing startup/boot scripts, and helping junior teammates ramp up.</li>
+              </ul>
+            </article>
+
+            <article class="focus-card">
+              <h3>Role Fit &amp; Hiring Logistics</h3>
+              <p>Clear details for scheduling interviews and role matching.</p>
+              <ul class="bullet-list" style="margin-bottom: 14px;">
+                <li><strong>Best-Fit Titles:</strong> Drone / UAV Software Developer, Embedded Linux Engineer, or C++ / Qt Application Developer.</li>
+                <li><strong>Work Mode:</strong> Open to on-site, hybrid, or remote across Bengaluru, Chennai, and Coimbatore.</li>
+                <li><strong>Notice Period:</strong> 45 working days.</li>
+                <li><strong>Direct Contact:</strong> Email <strong>kailash.devcodes@gmail.com</strong> (phone number is on the 1-Page Resume).</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAILORED B: Companies & Teams View -->
+        <div id="personaCompany" class="app-hidden">
+          <div class="section-header">
+            <div>
+              <span class="eyebrow">For Companies &amp; Engineering Teams</span>
+              <h2 class="section-title">How I Collaborate &amp; What I'm Focused On</h2>
+              <p class="section-sub">A practical look at my day-to-day drone software work and how I partner with hardware, firmware, and product teams.</p>
+            </div>
+          </div>
+
+          <div class="focus-grid">
+            <article class="focus-card">
+              <h3>Day-to-Day Focus at SkyX Aerospace</h3>
+              <p>Building software that keeps field operators and autonomous drones connected.</p>
+              <ul class="bullet-list">
+                <li><strong>Operator Experience:</strong> Extending an In-House Enterprise UAV GCS on QGroundControl (C++/Qt/QML) for smoother fleet workflows.</li>
+                <li><strong>Autonomous Touchdowns:</strong> Connecting companion computers, cameras (QR alignment), and LiDAR sensors over MAVLink.</li>
+                <li><strong>Remote Connectivity:</strong> Routing MAVLink telemetry over the internet so flights can be monitored beyond local radio range.</li>
+                <li><strong>AI-Assisted SDLC:</strong> Leveraged AI-assisted engineering workflows across design, implementation, debugging, and testing to accelerate C++/Qt feature delivery.</li>
+              </ul>
+            </article>
+
+            <article class="focus-card">
+              <h3>Cross-Functional Collaboration</h3>
+              <p>Partnering with hardware, FPGA, and product teams across Aerowave Systems (past) and SkyX Aerospace (present).</p>
+              <ul class="bullet-list">
+                <li><strong>Hardware–Software Collaboration (Aerowave Systems):</strong> Working directly with FPGA and electronics engineers on register-level control and hardware test HMIs.</li>
+                <li><strong>Field &amp; Customer Readiness (Aerowave Systems &amp; SkyX Aerospace):</strong> Turning prototypes into stable Linux services and field-ready tools with boot scripts, logging, and repeatable testing.</li>
+                <li><strong>Technical Discussions:</strong> Happy to compare notes on QGC workflows, IP telemetry reliability, or Embedded Linux bring-up.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAILORED C: Career Mentoring View -->
+        <div id="personaMentor" class="app-hidden">
+          <div class="section-header">
+            <div>
+              <span class="eyebrow">For Career Guidance &amp; Mentorship</span>
+              <h2 class="section-title">My Learning Journey &amp; Where I Need Advice</h2>
+              <p class="section-sub">Thank you for taking time to look at my background. Here is how I got here and the honest questions I'm trying to answer next.</p>
+            </div>
+          </div>
+
+          <div class="focus-grid">
+            <article class="focus-card">
+              <h3>How I Got Here (2023 – Present)</h3>
+              <p>I graduated with a BCA in 2023 and built my engineering foundation by jumping straight into real hardware projects.</p>
+              <ul class="bullet-list">
+                <li><strong>First Two Years (Aerowave Systems):</strong> Learned Embedded Linux, Xilinx Zynq, FPGA register logic, CFAR detection, and Qt GUIs while shipping radar test systems to customers.</li>
+                <li><strong>Giving Back (Error Makes Clever):</strong> Spent time as a DevOps Co-Mentor helping students stay consistent with CI/CD and GitHub workflows.</li>
+                <li><strong>Current Chapter (SkyX):</strong> Transitioned into drone software—working across QGroundControl, companion landing loops, and internet telemetry.</li>
+              </ul>
+            </article>
+
+            <article class="focus-card">
+              <h3>3 Questions I'd Love Your Perspective On</h3>
+              <p>Areas where advice from a senior engineer or architect would help me most.</p>
+              <ul class="bullet-list">
+                <li><strong>Feature Builder → Systems Architect:</strong> How do I build the habit of designing whole drone or embedded architectures, not just individual modules?</li>
+                <li><strong>Next 2-Year Depth:</strong> Between ROS 2, modern C++17/20, Yocto/RTOS, and cloud robotics, where should I invest my study time?</li>
+                <li><strong>Long-Term Growth:</strong> How can someone with a BCA and strong hands-on systems work best position themselves for senior product teams?</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <!-- Project / Work Explorer -->
+      <section id="work" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="eyebrow">Projects &amp; Systems</span>
+              <h2 class="section-title">What I've Built</h2>
+              <p class="section-sub">Click any project to see the flow from hardware to software and my role in building it.</p>
+            </div>
+          </div>
+
+          <div class="explorer-shell">
+            <div class="explorer-nav" role="tablist" aria-label="Select a project">
+              <button class="explorer-item active" type="button" data-arch="arch1">
+                <span class="exp-nav-title">In-House Enterprise UAV GCS &amp; Internet Telemetry</span>
+                <span class="exp-nav-org">SkyX Aerospace</span>
+              </button>
+              <button class="explorer-item" type="button" data-arch="arch2">
+                <span class="exp-nav-title">QR Precision Landing &amp; LiDAR Soft Landing</span>
+                <span class="exp-nav-org">SkyX Aerospace</span>
+              </button>
+              <button class="explorer-item" type="button" data-arch="arch3">
+                <span class="exp-nav-title">DRFM &amp; DRPU: FPGA Logic &amp; CFAR Detection</span>
+                <span class="exp-nav-org">Aerowave Systems</span>
+              </button>
+              <button class="explorer-item" type="button" data-arch="arch4">
+                <span class="exp-nav-title">RFOF Monitoring &amp; Hardware Control GUIs</span>
+                <span class="exp-nav-org">Aerowave Systems</span>
+              </button>
+            </div>
+
+            <div class="explorer-detail">
+              <!-- Project 1 -->
+              <article class="detail-pane active" data-arch-pane="arch1">
+                <div class="detail-head">
+                  <h3>In-House Enterprise UAV GCS &amp; Internet Telemetry</h3>
+                  <p>A custom drone control application built on QGroundControl that monitors drones over the internet and connects to cloud analytics.</p>
+                </div>
+                <div class="diagram-wrap">
+                  <div class="diagram-caption">
+                    <span>How it fits together</span>
+                    <button class="diagram-zoom-btn" type="button" data-zoom-title="In-House Enterprise UAV GCS &amp; Internet Telemetry">View larger</button>
+                  </div>
+                  <div class="flow-diagram" aria-label="Drone to GCS and Cloud flow">
+                    <div class="flow-node">
+                      <span class="flow-node-title">Drone Autopilot</span>
+                      <span class="flow-node-sub">Flight controller</span>
+                    </div>
+                    <div class="flow-arrow" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+                    </div>
+                    <div class="flow-node">
+                      <span class="flow-node-title">Internet Link</span>
+                      <span class="flow-node-sub">MAVLink telemetry</span>
+                    </div>
+                    <div class="flow-arrow" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+                    </div>
+                    <div class="flow-node-stack">
+                      <div class="flow-node">
+                        <span class="flow-node-title">Enterprise GCS</span>
+                        <span class="flow-node-sub">QGC • Qt / QML</span>
+                      </div>
+                      <div class="flow-node">
+                        <span class="flow-node-title">Cloud Analytics</span>
+                        <span class="flow-node-sub">Fleet monitoring</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <ul class="bullet-list">
+                  <li>Customizing QGroundControl in C++, Qt, and QML to match enterprise drone workflows.</li>
+                  <li>Setting up internet-based MAVLink communication so operators can track flights remotely.</li>
+                  <li>Connecting flight telemetry with cloud tools for centralized fleet monitoring.</li>
+                </ul>
+                <div class="tag-row">
+                  <span class="tech-tag">QGroundControl</span>
+                  <span class="tech-tag">MAVLink</span>
+                  <span class="tech-tag">C++ / Qt / QML</span>
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Cloud Integration</span>
+                </div>
+              </article>
+
+              <!-- Project 2 -->
+              <article class="detail-pane" data-arch-pane="arch2">
+                <div class="detail-head">
+                  <h3>QR Precision Landing &amp; LiDAR Soft Landing</h3>
+                  <p>Helping a drone spot its landing target using a camera and touch down gently using LiDAR distance readings.</p>
+                </div>
+                <div class="diagram-wrap">
+                  <div class="diagram-caption">
+                    <span>How it fits together</span>
+                    <button class="diagram-zoom-btn" type="button" data-zoom-title="QR Precision Landing &amp; LiDAR Soft Landing">View larger</button>
+                  </div>
+                  <div class="flow-diagram" aria-label="QR precision landing and LiDAR soft landing flow">
+                    <div class="flow-node-stack">
+                      <div class="flow-node">
+                        <span class="flow-node-title">Camera</span>
+                        <span class="flow-node-sub">Finds QR target</span>
+                      </div>
+                      <div class="flow-node">
+                        <span class="flow-node-title">LiDAR Sensor</span>
+                        <span class="flow-node-sub">Measures ground height</span>
+                      </div>
+                    </div>
+                    <div class="flow-arrow" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+                    </div>
+                    <div class="flow-node">
+                      <span class="flow-node-title">Companion Computer</span>
+                      <span class="flow-node-sub">Guides position &amp; descent</span>
+                    </div>
+                    <div class="flow-arrow" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+                    </div>
+                    <div class="flow-node">
+                      <span class="flow-node-title">Flight Controller</span>
+                      <span class="flow-node-sub">MAVLink soft touchdown</span>
+                    </div>
+                  </div>
+                </div>
+                <ul class="bullet-list">
+                  <li>Connected the onboard companion computer with the flight controller so the drone aligns cleanly over QR markers.</li>
+                  <li>Used LiDAR height readings to smooth out the final descent for gentle, reliable landings.</li>
+                  <li>Tested the MAVLink messaging loop on Linux companion hardware.</li>
+                </ul>
+                <div class="tag-row">
+                  <span class="tech-tag">Companion Computer</span>
+                  <span class="tech-tag">MAVLink</span>
+                  <span class="tech-tag">PX4 / ArduPilot</span>
+                  <span class="tech-tag">LiDAR</span>
+                  <span class="tech-tag">Embedded Linux</span>
+                </div>
+              </article>
+
+              <!-- Project 3 -->
+              <article class="detail-pane" data-arch-pane="arch3">
+                <div class="detail-head">
+                  <h3>DRFM &amp; DRPU: Low-Latency FPGA Logic &amp; CFAR Detection</h3>
+                  <p>Embedded Linux software reading FPGA registers quickly, paired with a Qt control app and CFAR target detection.</p>
+                </div>
+                <div class="diagram-wrap">
+                  <div class="diagram-caption">
+                    <span>How it fits together</span>
+                    <button class="diagram-zoom-btn" type="button" data-zoom-title="DRFM &amp; DRPU: FPGA Logic &amp; CFAR Detection">View larger</button>
+                  </div>
+                  <div class="flow-diagram" aria-label="DRFM and DRPU FPGA and CFAR flow">
+                    <div class="flow-node">
+                      <span class="flow-node-title">FPGA Hardware</span>
+                      <span class="flow-node-sub">Hardware registers</span>
+                    </div>
+                    <div class="flow-arrow" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+                    </div>
+                    <div class="flow-node">
+                      <span class="flow-node-title">Zynq Embedded Linux</span>
+                      <span class="flow-node-sub">Fast register code</span>
+                    </div>
+                    <div class="flow-arrow" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+                    </div>
+                    <div class="flow-node">
+                      <span class="flow-node-title">CFAR Logic</span>
+                      <span class="flow-node-sub">Finds radar targets</span>
+                    </div>
+                    <div class="flow-arrow" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+                    </div>
+                    <div class="flow-node">
+                      <span class="flow-node-title">Qt Desktop App</span>
+                      <span class="flow-node-sub">Control &amp; display</span>
+                    </div>
+                  </div>
+                </div>
+                <ul class="bullet-list">
+                  <li><strong>DRFM:</strong> Wrote low-latency embedded code reading FPGA registers and running hardware-side logic designed with the FPGA engineer.</li>
+                  <li><strong>DRPU:</strong> Built a Qt desktop app to control the unit, handled fast FPGA data processing, and implemented <strong>CFAR</strong> logic for target detection.</li>
+                  <li>Built custom PetaLinux OS images from XSA hardware files and wrote TCP/UDP communication code between boards.</li>
+                </ul>
+                <div class="tag-row">
+                  <span class="tech-tag">Xilinx Zynq</span>
+                  <span class="tech-tag">PetaLinux / XSA</span>
+                  <span class="tech-tag">FPGA Registers</span>
+                  <span class="tech-tag">CFAR Detection</span>
+                  <span class="tech-tag">C / C++ / Qt</span>
+                </div>
+              </article>
+
+              <!-- Project 4 -->
+              <article class="detail-pane" data-arch-pane="arch4">
+                <div class="detail-head">
+                  <h3>RFOF Monitoring &amp; Hardware Control GUIs (ECHS / DF)</h3>
+                  <p>Desktop test tools and a Raspberry Pi monitoring service built so engineers and customers can test hardware reliably.</p>
+                </div>
+                <div class="diagram-wrap">
+                  <div class="diagram-caption">
+                    <span>How it fits together</span>
+                    <button class="diagram-zoom-btn" type="button" data-zoom-title="RFOF Monitoring &amp; Hardware Control GUIs">View larger</button>
+                  </div>
+                  <div class="flow-diagram" aria-label="RFOF and Hardware GUI flow">
+                    <div class="flow-node">
+                      <span class="flow-node-title">RF / Fiber Hardware</span>
+                      <span class="flow-node-sub">ECHS • DF • RFOF</span>
+                    </div>
+                    <div class="flow-arrow" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+                    </div>
+                    <div class="flow-node">
+                      <span class="flow-node-title">TCP / UDP Link</span>
+                      <span class="flow-node-sub">Custom data packets</span>
+                    </div>
+                    <div class="flow-arrow" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+                    </div>
+                    <div class="flow-node-stack">
+                      <div class="flow-node">
+                        <span class="flow-node-title">Raspberry Pi Monitor</span>
+                        <span class="flow-node-sub">NiceGUI + Auto-boot</span>
+                      </div>
+                      <div class="flow-node">
+                        <span class="flow-node-title">Qt Control GUIs</span>
+                        <span class="flow-node-sub">Testing &amp; RF control</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <ul class="bullet-list">
+                  <li><strong>RFOF:</strong> Built a Python (NiceGUI) Linux service on Raspberry Pi with live dashboards, logs, custom TCP/UDP packets, and startup boot scripts.</li>
+                  <li><strong>ECHS &amp; DF:</strong> Created multi-threaded Qt GUI tools to configure hardware parameters, check diagnostics live, and automate RF direction-finding tests.</li>
+                </ul>
+                <div class="tag-row">
+                  <span class="tech-tag">Python (NiceGUI)</span>
+                  <span class="tech-tag">Raspberry Pi</span>
+                  <span class="tech-tag">TCP / UDP</span>
+                  <span class="tech-tag">Multi-threading</span>
+                  <span class="tech-tag">Boot Scripts</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="eyebrow">Skills</span>
+              <h2 class="section-title">Tools &amp; Technologies I Work With</h2>
+            </div>
+          </div>
+
+          <div class="bento-grid">
+            <article class="bento-card">
+              <div>
+                <h3>Drone &amp; Ground Control</h3>
+                <p>Building operator screens, companion workflows, and remote telemetry for drones.</p>
+              </div>
+              <div class="tag-row">
+                <span class="tech-tag">QGroundControl (QGC)</span>
+                <span class="tech-tag">MAVLink</span>
+                <span class="tech-tag">PX4 / ArduPilot</span>
+                <span class="tech-tag">Companion Computers</span>
+                <span class="tech-tag">QR Precision Landing</span>
+                <span class="tech-tag">LiDAR Soft Landing</span>
+                <span class="tech-tag">Internet Telemetry</span>
+              </div>
+            </article>
+
+            <article class="bento-card">
+              <div>
+                <h3>Programming &amp; Desktop GUIs</h3>
+                <p>Writing responsive multi-threaded applications and hardware control tools.</p>
+              </div>
+              <div class="tag-row">
+                <span class="tech-tag">C</span>
+                <span class="tech-tag">C++</span>
+                <span class="tech-tag">Qt / QML</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">NiceGUI</span>
+                <span class="tech-tag">Multi-threading</span>
+                <span class="tech-tag">TCP / UDP Networking</span>
+              </div>
+            </article>
+
+            <article class="bento-card">
+              <div>
+                <h3>Embedded Linux &amp; Hardware</h3>
+                <p>Working closely with boards, Linux services, and FPGA-side data.</p>
+              </div>
+              <div class="tag-row">
+                <span class="tech-tag">Embedded Linux</span>
+                <span class="tech-tag">Xilinx / AMD Zynq</span>
+                <span class="tech-tag">PetaLinux (XSA)</span>
+                <span class="tech-tag">FPGA Register Logic</span>
+                <span class="tech-tag">Raspberry Pi</span>
+                <span class="tech-tag">CFAR Detection</span>
+                <span class="tech-tag">Linux Boot Scripts</span>
+              </div>
+            </article>
+
+            <article class="bento-card">
+              <div>
+                <h3>Cloud, DevOps &amp; Delivery</h3>
+                <p>Shipping reliable releases, running customer-site validation, and mentoring teammates.</p>
+              </div>
+              <div class="tag-row">
+                <span class="tech-tag">Cloud Integration</span>
+                <span class="tech-tag">CI / CD</span>
+                <span class="tech-tag">Git &amp; GitHub</span>
+                <span class="tech-tag">Bash &amp; SSH</span>
+                <span class="tech-tag">Customer Testing</span>
+                <span class="tech-tag">Team Mentoring</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="eyebrow">Background</span>
+              <h2 class="section-title">Experience &amp; Education</h2>
+            </div>
+          </div>
+
+          <div class="changelog-list">
+            <div class="changelog-row">
+              <div class="changelog-meta">
+                <span class="changelog-date">Apr 2026 – Present</span>
+                <div class="changelog-org">SkyX Aerospace Private Limited</div>
+                <div class="changelog-loc">Coimbatore</div>
+              </div>
+              <article class="changelog-card">
+                <h3>Drone Software Developer</h3>
+                <p>Working on drone ground control software, autonomous landing features, and internet telemetry.</p>
+                <ul class="bullet-list">
+                  <li>Contributing to an <strong>In-House Enterprise UAV GCS</strong> built on QGroundControl (Qt, QML, C++) with MAVLink and cloud analytics.</li>
+                  <li>Worked on <strong>QR-based precision landing</strong> and <strong>LiDAR-based soft landing</strong> using companion computers.</li>
+                  <li>Implemented <strong>internet-based MAVLink telemetry</strong> for remote drone monitoring.</li>
+                  <li><strong>AI-Assisted SDLC:</strong> Executed the complete software development lifecycle across planning, coding, testing, and delivery using AI-assisted workflows.</li>
+                </ul>
+              </article>
+            </div>
+
+            <div class="changelog-row">
+              <div class="changelog-meta">
+                <span class="changelog-date">Dec 2025 – Apr 2026</span>
+                <div class="changelog-org">Error Makes Clever</div>
+                <div class="changelog-loc">Remote</div>
+              </div>
+              <article class="changelog-card">
+                <h3>Technical Co-Mentor – DevOps</h3>
+                <ul class="bullet-list">
+                  <li>Helped coordinate mentor-student sessions and manage mentor-mentee connections for the DevOps track.</li>
+                  <li>Supported sessions covering CI/CD, cloud basics, and GitHub workflows.</li>
+                </ul>
+              </article>
+            </div>
+
+            <div class="changelog-row">
+              <div class="changelog-meta">
+                <span class="changelog-date">Jun 2023 – Jul 2025</span>
+                <div class="changelog-org">Aerowave Systems</div>
+                <div class="changelog-loc">Bengaluru</div>
+              </div>
+              <article class="changelog-card">
+                <h3>Research Development Software Engineer</h3>
+                <p>Built embedded Linux software and Qt control applications for radar and RF hardware products.</p>
+                <ul class="bullet-list">
+                  <li>Wrote low-latency embedded code reading FPGA registers on <strong>DRFM</strong>, and built the Qt control app + <strong>CFAR target detection</strong> on <strong>DRPU</strong>.</li>
+                  <li>Created custom PetaLinux OS images from XSA files for Xilinx/AMD Zynq and wrote TCP/UDP communication code.</li>
+                  <li>Built <strong>ECHS</strong> (hardware test GUI), <strong>DF</strong> (RF direction-finding GUI), and <strong>RFOF</strong> (Raspberry Pi NiceGUI monitor with auto-start scripts).</li>
+                  <li>Handled customer meetings, customer-side testing on delivery, and trained teammates and interns.</li>
+                </ul>
+              </article>
+            </div>
+
+            <div class="changelog-row">
+              <div class="changelog-meta">
+                <span class="changelog-date">Jun 2020 – Apr 2023</span>
+                <div class="changelog-org">Bharathidasan University</div>
+                <div class="changelog-loc">National College, Trichy</div>
+              </div>
+              <article class="changelog-card">
+                <h3>Bachelor of Computer Applications (BCA) — Computer Programming</h3>
+                <p style="margin-bottom:0;">Completed my undergraduate degree in computer programming.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact CTA -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="cta-card">
+            <div class="cta-copy">
+              <span class="eyebrow">Get in Touch</span>
+              <h2 id="ctaHeadline">Let's connect.</h2>
+              <p id="ctaSub">
+                Whether you'd like to set up a meeting, share career advice, or discuss an engineering role, feel free to write to me anytime.
+              </p>
+              <p style="margin-top: 10px; font-size: 0.85rem;">Based across Coimbatore, Chennai &amp; Bengaluru • Open to remote or relocation</p>
+            </div>
+            <div class="cta-actions">
+              <a href="mailto:kailash.devcodes@gmail.com?subject=Hello%20Kailash" class="btn btn-primary">
+                kailash.devcodes@gmail.com
+              </a>
+              <a id="bookFooterBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="display:none;">
+                Schedule a Call
+              </a>
+              <a href="https://www.linkedin.com/in/kailashsubramaniyan-b55514385" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                LinkedIn
+              </a>
+              <a href="resume.html" class="btn btn-secondary">
+                1-Page Resume
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© <span id="yearNow"></span> Kailash Subramaniyan</span>
+        <span>Project descriptions are kept general to respect company confidentiality.</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Diagram Larger View Modal -->
+  <div class="modal-backdrop" id="diagramModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modalTitle">How It Fits Together</h3>
+        <button class="icon-btn" id="closeModalBtn" type="button" aria-label="Close diagram">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-canvas" id="modalCanvas"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js?v=3"></script>
+</body>
+</html>
